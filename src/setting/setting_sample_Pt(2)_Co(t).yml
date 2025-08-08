@@ -1,0 +1,45 @@
+sputtering:
+  speed_shutter: 0.05         # v: speed of shutter (mm/s)
+  sputtering_rate: 0.03205    # rate: sputtering rate (nm/s) (5/156)
+  substrate_size: 17          # x_sub: size of substrate (mm)
+  zero_nm_range: 0            # x_0nm: range of 0nm (mm)
+  distance_between_bars: 0.6  # dist_bar: distance between bars (mm)
+  number_of_bars: 27          # num_bar: number of bars
+  right_end_bar_position: 16.3 # x_bar_max: position of right end bar (7.8+8.5 mm)
+  sputtering_time: 340        # time: sputtering time (s)
+  bar_length: 135             # l: length of bar
+
+physics:
+  ferromagnetic_material: "Co" # FM: Ferromagnetic material
+  saturation_magnetization: 1.25 # Ms: Saturation magnetization (Co)
+  nm_layer_thickness: 0    # t2: thickness of NM fixed layer (nm)
+  magnetic_field_angle_deg: 45 # theta: angle of magnetic field (deg)
+  elementary_charge: 1.602176634e-19 # e
+  hbar: 1.054571817e-34       # hbar
+  mu0: 1.26e-6                # mu0
+  gamma: 1.761e11             # gyromagnetic ratio (rad/s/T)
+
+fitting:
+  stfmr_half_points: 500      # half: number of points for half range
+  stfmr_total_points: 1000    # plotnum: total number of points (half*2)
+  frequency_initial: 12       # JH_Freini: initial frequency (GHz)
+  frequency_step: 1           # JH_Frestep: frequency step (GHz)
+  frequency_num: 1            # JH_Frenum: number of frequencies
+  linewidth_fit_range: [0, 15] # frequency range for linewidth fit (GHz)
+  kittel_fit_range: [0, 15]   # frequency range for Kittel fit (GHz)
+
+paths:
+  data_dir: "data"
+  results_dir: "results"
+  base_dir: "C:/Users/masah/Desktop/exp_stfmr_0613/sample_Ti(10)_Pt(2)_Co(t)"
+  r_dir_path: "C:/Users/masah/Desktop/exp_stfmr_0613/sample_Ti(10)_Pt(2)_Co(t)"
+
+plotting:
+  font_family: "Arial"
+  font_size: 25
+  axis_linewidth: 2.5
+  tick_major_width: 2.5
+  tick_minor_width: 2.5
+  tick_major_size: 7
+  tick_minor_size: 4
+  x_label: "$t_{}$ (nm)"
